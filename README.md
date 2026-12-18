@@ -10,7 +10,9 @@ Site estático, sem etapa de build: abra `index.html` no navegador ou sirva a pa
 - `marca.html`: guia de identidade visual (logo, cores, tipografia, regras de uso).
 - `css/site.css`: estilos e tokens de cor e tipografia, usados pelas duas páginas.
 - `assets/logo/`: arquivos SVG do logo (assinaturas vertical e horizontal, versões negativas, uma cor, símbolo e favicon).
+- `variacoes.html`: estudo com sete variações do logo (arquivos em `assets/logo/variacoes/`).
 - `tools/gerar-logo.py`: script que gera os SVGs do logo.
+- `tools/gerar-variacoes.py`: script que gera as variações.
 
 ## Regerar o logo
 
