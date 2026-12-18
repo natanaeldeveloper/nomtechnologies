@@ -158,6 +158,13 @@ section { padding: clamp(64px, 9vw, 128px) 0; }
 .sheet dt { font-family: var(--mono); font-size: 0.74rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); padding-top: 4px; }
 .sheet dd { font-size: 0.98rem; }
 
+.about-side { display: grid; gap: 32px; }
+.portrait { margin: 0; display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 1fr); gap: 20px; align-items: end; }
+.portrait img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 20%; border-bottom: 6px solid var(--sun); }
+.portrait figcaption { display: grid; gap: 2px; padding-bottom: 6px; }
+.portrait b { font-stretch: 112%; font-weight: 600; font-size: 1.15rem; letter-spacing: -0.01em; }
+.portrait span { color: var(--muted); font-size: 0.95rem; }
+
 /* Contato */
 .contact { background: var(--ink); color: var(--paper); position: relative; overflow: hidden; padding-bottom: 0; }
 .contact .sun-low { position: absolute; width: min(56vw, 680px); aspect-ratio: 1; border-radius: 50%; background: var(--sun); right: -6%; bottom: -34%; }
