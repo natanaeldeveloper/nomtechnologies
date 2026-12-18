@@ -36,9 +36,9 @@
 
   <main id="topo">
   <div class="hero-body wrap">
-    <p class="label">Consultoria e desenvolvimento de software · Fortaleza, CE</p>
+    <p class="label">Consultoria e desenvolvimento de produtos digitais · Fortaleza, CE</p>
     <h1 class="display" style="margin-top:22px"><span>Encontro a solução.</span><span>Depois escrevo o código.</span></h1>
-    <p class="hero-lede">Sou Natanael Martins, desenvolvedor full stack e consultor de software. Pela NOM Technologies, ajudo empresas a entender onde o processo trava, escolher a solução que faz sentido e colocá-la em produção.</p>
+    <p class="hero-lede">Sou Natanael Martins, desenvolvedor e consultor de software. Tenho dois produtos próprios no ar e trabalhei em plataformas de assinatura digital usadas por mais de 150 mil pessoas. Pela NOM Technologies, levo essa experiência para o problema da sua empresa.</p>
     <div class="hero-cta">
       <a class="btn" href="#contato"><span class="dot"></span>Falar sobre o meu problema</a>
       <a class="btn ghost" href="#casos">Ver trabalhos</a>
@@ -47,10 +47,10 @@
 
   <div class="wrap">
     <ul class="proof">
+      <li><b>150 mil+ usuários</b><span>na plataforma de assinatura digital em que atuo, o <em style="font-style:normal;white-space:nowrap">E-identidade</em></span></li>
+      <li><b>2 produtos próprios</b><span>no ar, do conceito à cobrança: Lynkora e Pronto Igreja</span></li>
       <li><b><em>2 meses<i>→</i></em> <em>1 semana</em></b><span>para corrigir avaliações diagnósticas na rede pública de ensino</span></li>
       <li><b><em>100 páginas<i>→</i></em> <em>~15&nbsp;s</em></b><span>na triagem de documentos por um agente de IA</span></li>
-      <li><b>5+ anos</b><span>entregando software usado por empresas e pelo setor público</span></li>
-      <li><b>1º lugar</b><span>no workshop de Spec-Based Development para IA</span></li>
     </ul>
   </div>
 </div>
@@ -71,8 +71,8 @@
         <p class="when"><b>Você recebe:</b> diagnóstico por escrito, recomendação e plano de execução.</p>
       </li>
       <li>
-        <h3>Desenvolvimento sob medida</h3>
-        <p>Sistemas web, APIs e produtos SaaS, da interface ao banco de dados. React e TypeScript no front-end, Node.js, NestJS ou Laravel no back-end, PostgreSQL ou MySQL.</p>
+        <h3>Produtos digitais e SaaS sob medida</h3>
+        <p>Do conceito ao primeiro cliente pagante: sistema web, aplicativo, API, planos e cobrança recorrente. React e TypeScript no front-end, Node.js, NestJS ou Laravel no back-end, PostgreSQL ou MySQL.</p>
         <p class="when"><b>Você recebe:</b> software em produção, testado e documentado.</p>
       </li>
       <li>
@@ -95,28 +95,92 @@
       <p class="label">Casos</p>
       <div>
         <h2 class="display">Trabalhos, pelo problema que resolveram</h2>
-        <p>Projetos em que atuei como desenvolvedor, em equipe ou como autor. Cada um começa pelo problema, porque é ele que define o que vale a pena construir.</p>
+        <p>Dois produtos que criei e mantenho, duas plataformas de grande alcance em cujo desenvolvimento participei e dois projetos de automação. Cada um começa pelo problema.</p>
       </div>
     </div>
 
     <div class="cases">
       <article class="case">
         <div class="case-meta">
-          <span class="label">Educação pública</span>
-          <span>SEDUC-CE</span>
-          <span>2021 – 2023</span>
+          <span class="label">Produto próprio · SaaS</span>
+          <span>Fundador e desenvolvedor</span>
+          <span>2026</span>
         </div>
         <div>
-          <h3>Gestão de avaliações diagnósticas</h3>
+          <h3>Lynkora, clientes, planos e cobrança num painel só</h3>
           <dl>
-            <div><dt>Problema</dt><dd>Digitar e corrigir as provas diagnósticas da rede levava dois meses. O retrato da alfabetização chegava tarde às escolas.</dd></div>
-            <div><dt>Solução</dt><dd>Levantei os requisitos, desenvolvi e mantive o sistema que centraliza o lançamento e a correção das avaliações.</dd></div>
+            <div><dt>Problema</dt><dd>Quem vende um app ou sistema por assinatura descobre que o gateway só cobra. Planos, limites de uso, período de teste e controle de acesso ficam por conta de quem desenvolve, e isso leva meses.</dd></div>
+            <div><dt>Solução</dt><dd>Uma camada pronta entre o produto e o gateway: o dono cria os planos no painel, o cliente assina pelo site e o Lynkora controla o consumo e dispara a cobrança por Pix, boleto ou cartão. Idealizei e desenvolvo o produto inteiro, incluindo API, documentação e site.</dd></div>
           </dl>
-          <p class="tags"><span>Levantamento de requisitos</span><span>Desenvolvimento</span><span>Sustentação</span></p>
+          <p class="tags"><span>NestJS + Fastify</span><span>PostgreSQL + Prisma</span><span>Redis / BullMQ</span><span>React</span><span>Asaas</span></p>
+          <p class="visit"><a href="https://lynkora.dev">lynkora.dev <i aria-hidden="true">→</i></a></p>
         </div>
         <div class="result">
-          <b>2 meses → 1&nbsp;semana</b>
-          <span>Escolas e rede passaram a ver com clareza o nível de alfabetização de cada turma.</span>
+          <b>0% sobre o faturamento</b>
+          <span>O preço é por clientes ativos. O dinheiro cai direto na conta de quem vende.</span>
+        </div>
+      </article>
+
+      <article class="case">
+        <div class="case-meta">
+          <span class="label">Produto próprio · Gestão</span>
+          <span>NOM Technologies</span>
+          <span>2026</span>
+        </div>
+        <div>
+          <h3>Pronto Igreja, a rotina da igreja em um painel e um app</h3>
+          <dl>
+            <div><dt>Problema</dt><dd>Cadastro de membros, agenda, eventos e retiros costumam ficar espalhados em planilhas, grupos de mensagem e cadernos.</dd></div>
+            <div><dt>Solução</dt><dd>Painel web e aplicativo instalável que reúnem pessoas, congregações, batizados, aniversariantes, carteirinhas, programação da semana, eventos e retiros. Cada pessoa vê só o que o seu papel permite, e uma mesma conta atende várias igrejas.</dd></div>
+          </dl>
+          <p class="tags"><span>Multi-igreja</span><span>Papéis e permissões</span><span>App instalável</span><span>Assinatura via Lynkora</span></p>
+          <p class="visit"><a href="https://prontoigreja.nomtechnologies.com.br/">prontoigreja.nomtechnologies.com.br <i aria-hidden="true">→</i></a></p>
+        </div>
+        <div class="result">
+          <b>Painel + aplicativo</b>
+          <span>Vendido por assinatura, com o checkout e a cobrança rodando no Lynkora.</span>
+        </div>
+      </article>
+
+      <article class="case">
+        <div class="case-meta">
+          <span class="label">Assinatura digital</span>
+          <span>FábricaInfo · desenvolvedor full stack</span>
+          <span>2023 – hoje</span>
+        </div>
+        <div>
+          <h3>E-identidade, assinatura digital com validade jurídica</h3>
+          <dl>
+            <div><dt>Problema</dt><dd>Pessoas e empresas precisam assinar contratos e documentos com validade jurídica, sem papel e sem deslocamento.</dd></div>
+            <div><dt>Solução</dt><dd>Plataforma web e aplicativo para assinar e enviar documentos por e-mail ou WhatsApp, com certificado ICP-Brasil, assinatura em lote, modo offline e API. Atuo de ponta a ponta, da interface em React ao back-end em Node.js e NestJS.</dd></div>
+          </dl>
+          <p class="tags"><span>React</span><span>NestJS</span><span>Laravel</span><span>APIs REST</span><span>Testes automatizados</span></p>
+          <p class="visit"><a href="https://e-identidade.com.br/">e-identidade.com.br <i aria-hidden="true">→</i></a></p>
+        </div>
+        <div class="result">
+          <b>150 mil+ usuários</b>
+          <span>Número divulgado pela própria plataforma.</span>
+        </div>
+      </article>
+
+      <article class="case">
+        <div class="case-meta">
+          <span class="label">Setor público</span>
+          <span>Participação no desenvolvimento</span>
+          <span>Confea</span>
+        </div>
+        <div>
+          <h3>CONFEABR, a carteira profissional digital do Confea</h3>
+          <dl>
+            <div><dt>Problema</dt><dd>O Conselho Federal de Engenharia e Agronomia precisava oferecer aos profissionais documentos e assinaturas digitais em um canal próprio e seguro.</dd></div>
+            <div><dt>Solução</dt><dd>Sistema de gestão de documentos e assinaturas digitais, com acesso do profissional aos serviços e validação pública de documentos. Participei da criação da plataforma.</dd></div>
+          </dl>
+          <p class="tags"><span>Documentos digitais</span><span>Assinatura digital</span><span>Validação de autenticidade</span></p>
+          <p class="visit"><a href="https://br.confea.org.br">br.confea.org.br <i aria-hidden="true">→</i></a></p>
+        </div>
+        <div class="result">
+          <b>Conselho federal</b>
+          <span>Serviço do Confea para engenheiros e agrônomos de todo o país.</span>
         </div>
       </article>
 
@@ -142,41 +206,21 @@
 
       <article class="case">
         <div class="case-meta">
-          <span class="label">Produto próprio</span>
-          <span>Lynkora · fundador</span>
-          <span>2026</span>
+          <span class="label">Educação pública</span>
+          <span>SEDUC-CE</span>
+          <span>2021 – 2023</span>
         </div>
         <div>
-          <h3>Lynkora, billing e metering para desenvolvedores</h3>
+          <h3>Gestão de avaliações diagnósticas</h3>
           <dl>
-            <div><dt>Problema</dt><dd>Quem vende software por uso precisa medir o consumo de cada cliente, aplicar limites de plano e cobrar. Montar isso do zero atrasa o produto principal.</dd></div>
-            <div><dt>Solução</dt><dd>Plataforma SaaS multi-tenant que mede o uso, controla planos e limites e orquestra o gateway de pagamento. Idealizei e desenvolvo o produto inteiro.</dd></div>
+            <div><dt>Problema</dt><dd>Digitar e corrigir as provas diagnósticas da rede levava dois meses. O retrato da alfabetização chegava tarde às escolas.</dd></div>
+            <div><dt>Solução</dt><dd>Levantei os requisitos, desenvolvi e mantive o sistema que centraliza o lançamento e a correção das avaliações.</dd></div>
           </dl>
-          <p class="tags"><span>NestJS + Fastify</span><span>PostgreSQL + Prisma</span><span>Redis / BullMQ</span><span>React</span><span>Clean Architecture</span></p>
+          <p class="tags"><span>Levantamento de requisitos</span><span>Desenvolvimento</span><span>Sustentação</span></p>
         </div>
         <div class="result">
-          <b>Do conceito ao produto</b>
-          <span>Arquitetura, back-end, front-end, autenticação JWT RS256 e autorização com CASL.</span>
-        </div>
-      </article>
-
-      <article class="case">
-        <div class="case-meta">
-          <span class="label">Assinatura digital</span>
-          <span>FábricaInfo</span>
-          <span>2023 – hoje</span>
-        </div>
-        <div>
-          <h3>E-identidade, assinatura com certificação ICP</h3>
-          <dl>
-            <div><dt>Problema</dt><dd>Pessoas e empresas precisam assinar documentos com validade jurídica sem depender de papel e cartório.</dd></div>
-            <div><dt>Solução</dt><dd>Atuo de ponta a ponta na plataforma, da interface em React ao back-end em Node.js e NestJS, com integrações por API REST e testes automatizados, em squad ágil.</dd></div>
-          </dl>
-          <p class="tags"><span>React</span><span>NestJS</span><span>Laravel</span><span>APIs REST</span><span>Scrum / Kanban</span></p>
-        </div>
-        <div class="result">
-          <b>Site + aplicativo</b>
-          <span>Em uso por pessoas físicas e empresas para dar validade jurídica a documentos.</span>
+          <b>2 meses → 1&nbsp;semana</b>
+          <span>Escolas e rede passaram a ver com clareza o nível de alfabetização de cada turma.</span>
         </div>
       </article>
     </div>
@@ -204,15 +248,17 @@
 <section id="sobre" style="padding-top:0">
   <div class="wrap about">
     <div>
-      <p class="label" style="margin-bottom:18px">Sobre</p>
+      <p class="label" style="margin-bottom:18px">Sobre e capacitação</p>
       <h2 class="display">Quem está por trás da NOM</h2>
       <div class="about-text">
         <p>NOM são as iniciais de Natanael Oliveira Martins. Sou desenvolvedor full stack há mais de cinco anos e trabalho em todo o ciclo do software: requisitos, modelagem, front-end, back-end, arquitetura e deploy.</p>
-        <p>Comecei no setor público, construindo sistemas educacionais para a rede de ensino do Ceará. Hoje desenvolvo uma plataforma de assinatura digital na FábricaInfo e a Lynkora, meu produto de billing para desenvolvedores.</p>
-        <p>Essa trajetória me ensinou a olhar primeiro para o processo e para as pessoas que o executam. O código vem depois, e fica melhor por isso.</p>
+        <p>Comecei no setor público, com sistemas educacionais para a rede de ensino do Ceará. Na FábricaInfo, trabalho em plataformas de assinatura digital. Em paralelo criei dois produtos próprios, o Lynkora e o Pronto Igreja.</p>
+        <p>Ter produto próprio muda a conversa. Eu já precisei definir preço, montar cobrança, escrever documentação e atender cliente. É com esse olhar de dono que analiso o seu projeto.</p>
       </div>
     </div>
     <dl class="sheet">
+      <div><dt>Experiência</dt><dd>Desde 2021, em setor público, empresa de software e produtos próprios.</dd></div>
+      <div><dt>Reconhecimento</dt><dd>1º lugar no workshop de Spec-Based Development para IA (2026).</dd></div>
       <div><dt>Base</dt><dd>Fortaleza, CE. Atendimento remoto para todo o Brasil.</dd></div>
       <div><dt>Front-end</dt><dd>React, Vue.js, TypeScript, JavaScript</dd></div>
       <div><dt>Back-end</dt><dd>Node.js, NestJS, Laravel, PHP, APIs REST</dd></div>

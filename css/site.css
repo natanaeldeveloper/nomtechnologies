@@ -137,6 +137,10 @@ section { padding: clamp(64px, 9vw, 128px) 0; }
 .result b { font-stretch: 125%; font-weight: 600; font-size: clamp(1.5rem, 2.6vw, 2.3rem); letter-spacing: -0.025em; line-height: 1.08; font-variant-numeric: tabular-nums; }
 .result span { font-size: 0.92rem; color: var(--muted); line-height: 1.4; }
 
+.visit { margin-top: 18px; font-weight: 600; font-size: 0.95rem; }
+.visit a { color: var(--sea); text-underline-offset: 4px; }
+.visit i { font-style: normal; }
+
 /* Método */
 .steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; border-top: 2px solid var(--ink); counter-reset: step; }
 .steps li { counter-increment: step; padding: 24px 28px 0 0; display: grid; gap: 10px; align-content: start; }
